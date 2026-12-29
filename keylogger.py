@@ -1,5 +1,4 @@
-from pynput import keyboard  # type: ignore
-
+from pynput import keyboard  
 IGNORAR = {
     keyboard.Key.shift_l,
     keyboard.Key.shift_r,
